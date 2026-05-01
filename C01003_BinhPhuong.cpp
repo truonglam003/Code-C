@@ -1,0 +1,10 @@
+#include<stdio.h>
+int main(){
+	int a;
+	scanf("%d",&a);
+	while(a--){
+		long long b;
+		scanf("%lld",&b);
+		printf("%lld\n",b*b);
+	}
+}
